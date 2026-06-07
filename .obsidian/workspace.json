@@ -8,30 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "2b948bd9c034c0f1",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "static/Pasted image 20260607223401.png"
-              },
-              "icon": "lucide-image",
-              "title": "Pasted image 20260607223401"
-            }
-          },
-          {
-            "id": "29a3db56100b5732",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "static/Pasted image 20260607223404.png"
-              },
-              "icon": "lucide-image",
-              "title": "Pasted image 20260607223404"
-            }
-          },
-          {
             "id": "cab09d69bbf4b433",
             "type": "leaf",
             "state": {
@@ -45,8 +21,7 @@
               "title": "플래터 (Platter)"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -219,8 +194,11 @@
   },
   "active": "cab09d69bbf4b433",
   "lastOpenFiles": [
+    "Pasted image 20260607224428.png",
     "대학교/컴퓨터 구조/9. 보조 기억장치/하드 디스크 드라이브 (HDD).md",
+    "대학교/컴퓨터 구조/8. 캐시 (Cache).md",
     "플래터 (Platter).md",
+    "Pasted image 20260607224416.png",
     "Test.md",
     "static/Pasted image 20260607223401.png",
     "static/Pasted image 20260607223637.png",
@@ -229,7 +207,6 @@
     "대학교/무제",
     "Pasted image 20260607223529.png",
     "대학교/컴퓨터 구조/9. 보조 기억장치.md",
-    "대학교/컴퓨터 구조/8. 캐시 (Cache).md",
     "대학교/컴퓨터 구조/8. Cache/집합 연관 매핑(Set Associative Mapping).md",
     "대학교/컴퓨터 구조/8. Cache/직접 매핑(Direct Mapping).md",
     "대학교/컴퓨터 구조/8. Cache/연관 매핑(Associative Mapping).md",
@@ -257,7 +234,6 @@
     "[[교체.md",
     "[교체.md",
     "교체알고리즘.md",
-    "교체.md",
-    "().md"
+    "교체.md"
   ]
 }
