@@ -11,10 +11,14 @@
             "id": "2b948bd9c034c0f1",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "그래프 뷰"
+              "type": "markdown",
+              "state": {
+                "file": "하드 디스크 드라이브 (HDD).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "하드 디스크 드라이브 (HDD)"
             }
           }
         ]
@@ -173,7 +177,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -189,6 +194,13 @@
   },
   "active": "2b948bd9c034c0f1",
   "lastOpenFiles": [
+    "Pasted image 20260607223637.png",
+    "Pasted image 20260607223529.png",
+    "Pasted image 20260607223404.png",
+    "Pasted image 20260607223401.png",
+    "대학교/컴퓨터 구조/9. 보조 기억장치.md",
+    "하드 디스크 드라이브 (HDD).md",
+    "대학교/컴퓨터 구조/8. 캐시 (Cache).md",
     "Test.md",
     "대학교/컴퓨터 구조/8. Cache/집합 연관 매핑(Set Associative Mapping).md",
     "대학교/컴퓨터 구조/8. Cache/직접 매핑(Direct Mapping).md",
@@ -196,9 +208,7 @@
     "대학교/컴퓨터 구조/8. Cache/즉시 쓰기(Write-Through).md",
     "대학교/컴퓨터 구조/8. Cache/나중 쓰기(Wirte-Back).md",
     "대학교/컴퓨터 구조/8. Cache/교체 알고리즘.md",
-    "대학교/컴퓨터 구조/9. 보조 기억장치.md",
     "대학교/컴퓨터 구조/9. 보조 기억장치",
-    "대학교/컴퓨터 구조/8. 캐시 (Cache).md",
     "대학교/컴퓨터 구조/8. Cache",
     "대학교/26-1 기말고사/컴퓨터 구조.md",
     "대학교/컴퓨터 구조",
@@ -222,8 +232,6 @@
     "[교체.md",
     "교체알고리즘.md",
     "교체.md",
-    "().md",
-    "무제.md",
-    "무제 1.md"
+    "().md"
   ]
 }
