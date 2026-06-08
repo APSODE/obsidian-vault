@@ -1,9 +1,11 @@
 /* 읽기 모드 */
 .markdown-rendered code {
   color: rgb(92, 245, 206) !important;
+  background-color: rgba(92, 245, 206, 0.15) !important;
 }
 
 /* 편집 모드 (Live Preview / Source) */
 .cm-s-obsidian .cm-inline-code {
   color: rgb(92, 245, 206) !important;
+  background-color: rgba(92, 245, 206, 0.15) !important;
 }

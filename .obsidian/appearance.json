@@ -2,6 +2,7 @@
   "theme": "obsidian",
   "accentColor": "#5cf5ce",
   "enabledCssSnippets": [
-    "custom-code"
+    "custom-code",
+    "custon-code"
   ]
 }
