@@ -3,6 +3,7 @@
   "accentColor": "#5cf5ce",
   "enabledCssSnippets": [
     "custom-code",
-    "custon-code"
+    "custon-code",
+    "math-size"
   ]
 }
