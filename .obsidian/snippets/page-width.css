@@ -1,5 +1,5 @@
 /* 콘텐츠 최대 너비 설정 */
 .markdown-source-view.mod-cm6 .cm-contentContainer,
 .markdown-reading-view .markdown-rendered {
-  max-width: 2000px; /* 원하는 너비로 조절 */
+  max-width: 1300px; /* 원하는 너비로 조절 */
 }
