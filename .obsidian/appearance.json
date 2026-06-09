@@ -4,6 +4,7 @@
   "enabledCssSnippets": [
     "custom-code",
     "custon-code",
-    "math-size"
+    "math-size",
+    "page-width"
   ]
 }
