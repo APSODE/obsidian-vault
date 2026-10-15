@@ -2,5 +2,6 @@
   "promptDelete": false,
   "alwaysUpdateLinks": true,
   "vimMode": false,
-  "spellcheck": false
+  "spellcheck": false,
+  "attachmentFolderPath": "90_첨부"
 }
