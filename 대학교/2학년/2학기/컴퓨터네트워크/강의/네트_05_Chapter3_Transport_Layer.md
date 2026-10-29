@@ -6,7 +6,7 @@ tags: [컴퓨터네트워크, 전송계층, TCP]
 aliases: [Chapter 3, 전송 계층, TCP, UDP, 혼잡 제어]
 source: Chapter 3 Transport Layer PPT (139장) — 05_Chapter3_Transport_Layer.md
 ---
-
+	
 # Chapter 3 Transport Layer
 
 상위: [[컴퓨터네트워크 MOC]] | 이전: [[네트_04_Chapter2_Application_Layer]] | 다음: [[네트_06_Checksum]]
