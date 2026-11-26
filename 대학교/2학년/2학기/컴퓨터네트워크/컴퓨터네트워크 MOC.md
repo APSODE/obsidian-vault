@@ -20,6 +20,7 @@ aliases:
 - 슬라이드 텍스트 6개: `~/claude-export/2026-10-15/project-files/시험공부용-문제실행기/claude/컴퓨터네트워크_수업자료/`
 - 기존 노트: `99_backup/2026-10-15_구조변경_전/수업자료_옵시디언_vault/컴퓨터네트워크/`
 - 중간고사 족보 (2025-10-22) — 문제 실행기 JSX
+- 07~10 원본 (교재 Chapter 4 · 시험 단원 4장): `lecture/컴퓨터네트워크/4장/` — 07: Chapter_4_-_part.ppt, 4_NAT_DHCP.ppt · 08: 추가3_IP 주소.ppt · 09: 추가5_라우팅 프로토콜 - 기본 개념.ppt · 10: 추가6_동적 라우팅 프로토콜.ppt
 
 ## 강의
 | 순서 | 노트 | 핵심 키워드 |
@@ -30,8 +31,17 @@ aliases:
 | 4 | [[네트_04_Chapter2_Application_Layer]] | C/S·P2P, SMTP·MIME·Base64, POP3/IMAP, DNS |
 | 5 | [[네트_05_Chapter3_Transport_Layer]] | 다중화, UDP, rdt·GBN·SR, TCP, 흐름·혼잡 제어 |
 | 6 | [[네트_06_Checksum]] | 1의 보수 합, IP/UDP/TCP checksum |
+| 7 | [[네트_07_Chapter_4_Network_Layer]] | NAT, PAT, DHCP, Relay Agent, Proxy Agent, IPv4 데이터그램, IP 단편화, MTU, IPv6, 터널링 |
+| 8 | [[네트_08_IP_주소]] | IPv4, Subnet Mask, Classful, Subnetting, VLSM, Supernetting, CIDR |
+| 9 | [[네트_09_라우팅_프로토콜_기본_개념]] | 라우팅 테이블, 정적/디폴트/동적 라우팅, IGP/EGP, Classful/Classless, AS, 관리 거리(AD), 메트릭(RIP/OSPF) |
+| 10 | [[네트_10_동적_라우팅_프로토콜]] | 동적 라우팅, IGP, EGP, RIP, OSPF, Dijkstra, BGP, AS-PATH, NEXT-HOP, Local Preference |
 
 ## 예제
+
+- [[네트_07_IP단편화_예제]] — MTU에 따른 IPv4 데이터그램 단일·다중 단편화(Length, MF, Offset 계산) 풀이
+- [[네트_08_IP주소_계산_예제]] — IP 클래스 판별, 서브넷팅, VLSM, 수퍼넷팅 단계별 풀이 모음
+- [[네트_09_OSPF비용계산_예제]] — OSPF 대역폭 기반 비용(Cost) 공식 적용 및 다중 경로 중 최적 경로 비교 계산
+- [[네트_10_동적라우팅_예제]] — RIP 테이블 갱신, OSPF Dijkstra 최단 경로 및 대역폭 비용 계산 단계별 풀이
 
 ## 시험
 - 중간고사: 

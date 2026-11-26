@@ -9,7 +9,7 @@ source: Checksum PPT (13장) — 06_Checksum.md
 
 # Checksum (IP, TCP, UDP)
 
-상위: [[컴퓨터네트워크 MOC]] | 이전: [[네트_05_Chapter3_Transport_Layer]]
+상위: [[컴퓨터네트워크 MOC]] | 이전: [[네트_05_Chapter3_Transport_Layer]] | 다음: [[네트_07_Chapter_4_Network_Layer]]
 
 ## 한눈에 보기
 - 송신: n비트 k개 구간 → **1의 보수 합** → **보수** = checksum

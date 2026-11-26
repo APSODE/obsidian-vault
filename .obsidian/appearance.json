@@ -6,5 +6,6 @@
     "custon-code",
     "math-size",
     "page-width"
-  ]
+  ],
+  "showRibbon": true
 }
