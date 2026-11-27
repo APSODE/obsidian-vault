@@ -24,10 +24,12 @@ aliases:
 - 6장 원본: `lecture/오픈소스소프트웨어/6장/` (OpenSW_06_LINUX개발환경(1).pptx)
 - 7장 원본: `lecture/오픈소스소프트웨어/7장/` (OpenSW_07_LINUX개발환경(2).pptx)
 - 8장 원본: `lecture/오픈소스소프트웨어/8장/` (OpenSW_08_LINUX개발환경(3).pptx)
+- 0장 원본: `lecture/오픈소스소프트웨어/0장/` (OpenSW_00_강의개요.pptx, 자료_OSI_OSS_Definition.pdf, 자료_공개SW솔루션맵.pdf, 자료_공개SW솔루션분류체계.pdf)
 
 ## 강의
 | 순서 | 노트 | 핵심 키워드 |
 |---|---|---|
+| 0 | [[오픈_00_강의개요·참고_자료]] | OSS, OSI, 오픈소스 정의(OSD), 10가지 기준, 공개SW 솔루션맵, 공개SW 분류체계 |
 | 1 | [[오픈_01_OSS_개요]] | OSS, FOSS, OSI 10가지 조건, GPL, LGPL, MPL, BSD, Apache, 지적재산권, 솔루션 맵, VirtualBox, Ubuntu LTS |
 | 2 | [[오픈_02_Linux_실습환경_구축]] | VirtualBox, Hyper-V, VT-x/AMD-V, Host/Guest OS, Ubuntu 26.04 LTS, VDI, 동적할당, Guest Additions, 공유 폴더, vboxsf |
 | 3 | [[오픈_03_Linux_개요]] | Linux, 커널, 쉘, 배포판, Ubuntu, LTS, GNOME, 터미널, 프롬프트, 리디렉션, 파이프, 기초 명령어 |
