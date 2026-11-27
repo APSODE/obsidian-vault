@@ -9,7 +9,7 @@ source: 07 JavaScript 기초 PPT (67장) — 07_Javascript_기초.md
 
 # Javascript 기초
 
-상위: [[웹프로그래밍 MOC]] | 이전: [[웹_06_Flexbox]] | 같은 주차: [[웹_07_애니메이션_Transform_Transition]]
+상위: [[웹프로그래밍 MOC]] | 이전: [[웹_06_Flexbox]] | 다음: [[웹_09_모듈_시스템과_JSX]] | 같은 주차: [[웹_07_애니메이션_Transform_Transition]]
 
 ## 한눈에 보기
 - JS = 웹 페이지를 **동적**으로 만드는 언어, 표준은 **ECMAScript**(ES6 = 2015), Java와 무관
