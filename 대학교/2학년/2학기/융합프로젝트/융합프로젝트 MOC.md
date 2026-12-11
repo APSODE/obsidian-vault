@@ -28,6 +28,7 @@ aliases:
 - 8장 원본: `lecture/융합프로젝트/8장/` (8-소켓 옵션.ppt)
 - 9장 원본: `lecture/융합프로젝트/9장/` (JDBC 프로그래밍과 MVC모델.pptx)
 - 10장 원본: `lecture/융합프로젝트/10장/` (4 트랜잭션관리와 DB설계기초.pptx)
+- 12장 원본: `lecture/융합프로젝트/12장/` (9-멀티쓰레드.ppt)
 
 ## 강의
 | 순서 | 노트 | 핵심 키워드 |
@@ -44,6 +45,7 @@ aliases:
 | 9 | [[융프_09_JDBC_프로그래밍과_MVC_모델]] | JDBC, PreparedStatement, ResultSet, Cursor, MVC, DAO, DTO, 싱글톤 패턴 |
 | 10 | [[융프_10_트랜잭션_관리와_DB_설계_기초]] | JDBC 트랜잭션, setAutoCommit, commit/rollback, Service 계층 Connection 전달, 인조키, 식별/비식별 관계, 테이블 관계(1:1·1:N·N:M), 외래키, BLOB |
 | 11 | [[융프_11_MyBatis]] | MyBatis, Persistence Framework, SqlSessionFactory, SqlSession, Mapper XML, resultMap, resultType, 트랜잭션, Mapper 인터페이스, 어노테이션, 동적 SQL |
+| 12 | [[융프_12_멀티쓰레드]] | 동시성 기술, 멀티프로세스, 멀티쓰레드, 논블로킹 I/O, 비동기 I/O, JVM 메모리 구조, Thread, Runnable, interrupt, join, 임계 영역, synchronized |
 
 ## 예제
 

@@ -141,7 +141,7 @@ $$TimeoutInterval(RTO) = EstimatedRTT + 4 \cdot DevRTT$$
 
 > [!example] 예제 (보충 — 원본에 없는 숫자 예)
 > 첫 SampleRTT 100ms → Est 100, Dev 50, RTO = 100 + 200 = **300ms**
-> 다음 SampleRTT 120ms → Dev = 0.75·50 + 0.25·|120−100| = **42.5** (기존 Est 사용), Est = 0.875·100 + 0.125·120 = **102.5**, RTO = 102.5 + 170 = **272.5ms**
+> 다음 SampleRTT 120ms → Est = 0.875·100 + 0.125·120 = **102.5** (먼저 갱신), Dev = 0.75·50 + 0.25·|120−102.5| = **41.875** (새 Est 사용 — 수업 예제 p.68~69 순서), RTO = 102.5 + 4·41.875 = **270ms**
 
 ### TCP 신뢰적 전송 (s.71~81)
 - IP의 비신뢰 서비스 위에 rdt: **파이프라인, 누적 ACK, 재전송 타이머 1개**
@@ -231,13 +231,13 @@ $$TimeoutInterval(RTO) = EstimatedRTT + 4 \cdot DevRTT$$
 - 3가지 메커니즘: **AIMD**, **slow start**, timeout 후 보수적 동작
 - 송신 제한: `LastByteSent − LastByteAcked ≤ cwnd`, 전송률 ≈ **cwnd / RTT** bytes/sec
 
-| 단계 | 조건 | cwnd 변화 |
-|---|---|---|
-| **Slow Start** | cwnd < ssthresh | 시작 1 MSS, **ACK마다 +1 MSS → RTT마다 2배**(지수) |
-| **Congestion Avoidance** | cwnd ≥ ssthresh | ACK마다 **+MSS × (MSS/cwnd)** → **RTT마다 +1 MSS**(선형) |
-| **3 dup ACK** (Reno, fast recovery) | | ssthresh = cwnd/2, **cwnd = ssthresh**(FSM: ssthresh + 3), CA로 |
-| **Timeout** | | ssthresh = cwnd/2, **cwnd = 1 MSS**, SS로 |
-| dup ACK | | 카운트만 증가 |
+| 단계                                  | 조건              | cwnd 변화                                                        |
+| ----------------------------------- | --------------- | -------------------------------------------------------------- |
+| **Slow Start**                      | cwnd < ssthresh | 시작 1 MSS, **ACK마다 +1 MSS → RTT마다 2배**(지수)                      |
+| **Congestion Avoidance**            | cwnd ≥ ssthresh | ACK마다 **+MSS × (MSS/cwnd)** → **RTT마다 +1 MSS**(선형)             |
+| **3 dup ACK** (Reno, fast recovery) |                 | ssthresh = cwnd/2, **cwnd = ssthresh**(FSM: ssthresh + 3), CA로 |
+| **Timeout**                         |                 | ssthresh = cwnd/2, **cwnd = 1 MSS**, SS로                       |
+| dup ACK                             |                 | 카운트만 증가                                                        |
 
 - **AIMD**: 손실까지 RTT마다 +1 MSS(additive increase), 손실 시 **절반**(multiplicative decrease) → **톱니(saw tooth)**
 - **TCP Tahoe**: timeout·3 dup ACK 모두 cwnd = **1**

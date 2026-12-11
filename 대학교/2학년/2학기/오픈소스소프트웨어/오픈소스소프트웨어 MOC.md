@@ -25,6 +25,7 @@ aliases:
 - 7장 원본: `lecture/오픈소스소프트웨어/7장/` (OpenSW_07_LINUX개발환경(2).pptx)
 - 8장 원본: `lecture/오픈소스소프트웨어/8장/` (OpenSW_08_LINUX개발환경(3).pptx)
 - 0장 원본: `lecture/오픈소스소프트웨어/0장/` (OpenSW_00_강의개요.pptx, 자료_OSI_OSS_Definition.pdf, 자료_공개SW솔루션맵.pdf, 자료_공개SW솔루션분류체계.pdf)
+- 9장 원본: `lecture/오픈소스소프트웨어/9장/` (OpenSW_09_GIT개요.pptx)
 
 ## 강의
 | 순서 | 노트 | 핵심 키워드 |
@@ -38,6 +39,7 @@ aliases:
 | 6 | [[오픈_06_Linux_개발환경_1]] | Shell, bash, 환경변수, alias, history, PS1, 환경설정파일, vi, vim, 명령모드, 실행모드 |
 | 7 | [[오픈_07_Linux_개발환경_2]] | Shell Script, Shell Program, read, expr, bc, if, for, while, until, case, select, 디버깅(-x), 함수 |
 | 8 | [[오픈_08_Linux_개발환경_3]] | 패키지 관리, dpkg/apt, tar, gzip/bzip2, gcc, Makefile, gdb |
+| 9 | [[오픈_09_GIT_개요]] | VCS, DVCS, Git, GitHub, 스냅샷, SHA-1, Staging Area, git init, git status, git add, git commit, git diff, git log |
 
 ## 예제
 

@@ -30,6 +30,7 @@ aliases:
 - 16장 원본: `lecture/웹프로그래밍/16장/` (9 Axios.pptx)
 - 17장 원본: `lecture/웹프로그래밍/17장/` (10 라우팅.pptx)
 - 18장 원본: `lecture/웹프로그래밍/18장/` (11 React Query.pptx)
+- 19장 원본: `lecture/웹프로그래밍/19장/` (12 로그인처리.pptx)
 
 ## 강의
 | 순서 | 노트 | 핵심 키워드 |
@@ -52,6 +53,7 @@ aliases:
 | 16 | [[웹_16_Axios]] | Axios, HTTP Method, JSON Placeholder, 응답 처리, apiClient, AbortController, Early Return, Interceptor, useSyncExternalStore, WeakSet |
 | 17 | [[웹_17_라우팅]] | Layout, Outlet, BrowserRouter, Routes, Route, Navigate, Link, useParams, useNavigate, useLocation, useSearchParams |
 | 18 | [[웹_18_React_Query]] | TanStack Query, 서버 상태, QueryClient, useQuery, useMutation, 캐시 관리, isPending, isFetching, 관심사 분리 |
+| 19 | [[웹_19_로그인처리]] | 무상태(Stateless), 인증(Authentication), 쿠키(Cookie), 세션(Session), CORS, express-session, regenerate(), ProtectedRoute, withCredentials |
 
 ## 예제
 

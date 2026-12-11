@@ -9,7 +9,7 @@ source: 5MyBatis.pptx
 
 # MyBatis
 
-상위: [[융합프로젝트 MOC]] | 이전: [[융프_10_트랜잭션_관리와_DB_설계_기초]]
+상위: [[융합프로젝트 MOC]] | 이전: [[융프_10_트랜잭션_관리와_DB_설계_기초]] | 다음: [[융프_12_멀티쓰레드]]
 
 ## 한눈에 보기
 - **MyBatis**는 Java 기반의 **영속성 프레임워크(Persistence Framework)**이자 **SQL 매퍼(SQL Mapper)**로, 객체와 SQL 문·저장 프로시저를 XML 또는 어노테이션으로 연결함.

@@ -9,7 +9,7 @@ source: 11 React Query.pptx
 
 # React Query
 
-상위: [[웹프로그래밍 MOC]] | 이전: [[웹_17_라우팅]]
+상위: [[웹프로그래밍 MOC]] | 이전: [[웹_17_라우팅]] | 다음: [[웹_19_로그인처리]]
 
 ## 한눈에 보기
 - **TanStack Query(React Query)**는 서버가 원본을 관리하는 **서버 상태(Server State)**의 조회, 캐싱, 동기화, 갱신을 체계적으로 관리하는 라이브러리임.
